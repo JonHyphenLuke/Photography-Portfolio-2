@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LENS & LIGHT — Photography by [Your Name]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">L&amp;L</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#blog">Stories</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-grain"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Visual Storyteller &amp; Fine Art Photographer</p>
+      <h1 class="hero-title reveal">
+        <span class="line">THE WORLD</span>
+        <span class="line accent-stroke">THROUGH</span>
+        <span class="line">MY LENS</span>
+      </h1>
+      <p class="hero-sub reveal">Architecture · Portraiture · Landscape · Conceptual</p>
+      <div class="hero-cta reveal">
+        <a href="#portfolio" class="btn btn-primary">Explore Work</a>
+        <a href="#shop" class="btn btn-ghost">Buy Prints</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+    <!-- Floating image previews -->
+    <div class="hero-float float-1"></div>
+    <div class="hero-float float-2"></div>
+    <div class="hero-float float-3"></div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>ARCHITECTURE</span><span class="dot">✦</span>
+      <span>PORTRAITURE</span><span class="dot">✦</span>
+      <span>FINE ART PRINTS</span><span class="dot">✦</span>
+      <span>LANDSCAPE</span><span class="dot">✦</span>
+      <span>EDITORIAL</span><span class="dot">✦</span>
+      <span>LIMITED EDITIONS</span><span class="dot">✦</span>
+      <span>ARCHITECTURE</span><span class="dot">✦</span>
+      <span>PORTRAITURE</span><span class="dot">✦</span>
+      <span>FINE ART PRINTS</span><span class="dot">✦</span>
+      <span>LANDSCAPE</span><span class="dot">✦</span>
+      <span>EDITORIAL</span><span class="dot">✦</span>
+      <span>LIMITED EDITIONS</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-header">
+      <div class="section-tag reveal">— Portfolio</div>
+      <h2 class="section-title reveal">Selected <em>Works</em></h2>
+    </div>
+
+    <!-- Filter -->
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+      <button class="filter-btn" data-filter="portrait">Portrait</button>
+      <button class="filter-btn" data-filter="landscape">Landscape</button>
+      <button class="filter-btn" data-filter="conceptual">Conceptual</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+      <!-- Cards injected by JS -->
+    </div>
+
+    <div class="portfolio-more reveal">
+      <a href="#shop" class="btn btn-outline">View All &amp; Buy Prints →</a>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip">
+    <div class="about-image"></div>
+    <div class="about-content">
+      <div class="section-tag reveal">— About Me</div>
+      <h2 class="reveal">Light is my<br><em>language.</em></h2>
+      <p class="reveal">I've spent over a decade chasing the perfect frame — from the blue hour over fog-drenched mountains to the stark geometry of brutalist facades. My work lives at the intersection of technical precision and raw emotion.</p>
+      <p class="reveal">Every image I create is a conversation between light, shadow, and the story waiting to be told.</p>
+      <div class="about-stats reveal">
+        <div class="stat"><span class="stat-num">12+</span><span>Years Shooting</span></div>
+        <div class="stat"><span class="stat-num">340+</span><span>Prints Sold</span></div>
+        <div class="stat"><span class="stat-num">28</span><span>Exhibitions</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog" id="blog">
+    <div class="section-header">
+      <div class="section-tag reveal">— Stories &amp; Process</div>
+      <h2 class="section-title reveal">Behind the <em>Frame</em></h2>
+    </div>
+    <div class="blog-grid" id="blogGrid">
+      <!-- Injected by JS -->
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="shop">
+    <div class="shop-header">
+      <div class="section-tag reveal">— Fine Art Prints</div>
+      <h2 class="section-title reveal">Own a Piece of <em>Light</em></h2>
+      <p class="shop-sub reveal">Museum-quality Giclée prints on 310gsm archival paper. Each print is hand-signed and numbered.</p>
+    </div>
+
+    <div class="shop-grid" id="shopGrid">
+      <!-- Injected by JS -->
+    </div>
+
+    <!-- Cart -->
+    <div class="cart-bar" id="cartBar">
+      <span id="cartCount">0 items</span>
+      <span id="cartTotal">$0.00</span>
+      <button class="btn btn-primary" id="checkoutBtn">Checkout →</button>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="testimonials-inner">
+      <div class="section-tag reveal">— Collectors Say</div>
+      <div class="testimonial-track" id="testimonialTrack">
+        <blockquote class="testimonial active">
+          <p>"Absolutely breathtaking. The print quality exceeded every expectation — it transformed my living room into a gallery."</p>
+          <cite>— Sarah M., New York</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"I've collected photography for twenty years. This is among the finest work I've encountered. Genuinely moving."</p>
+          <cite>— James T., London</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"Fast shipping, perfect packaging, and the image is even more stunning in person. Will absolutely buy again."</p>
+          <cite>— Ana R., Barcelona</cite>
+        </blockquote>
+      </div>
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-bg"></div>
+    <div class="contact-content">
+      <div class="section-tag reveal">— Get in Touch</div>
+      <h2 class="reveal">Let's create<br><em>something beautiful.</em></h2>
+      <p class="reveal">Available for commissions, exhibitions, and licensing.</p>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email Address" required />
+            <label for="email">Email Address</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <select id="subject">
+            <option value="" disabled selected>Subject</option>
+            <option>Commission Work</option>
+            <option>Licensing Inquiry</option>
+            <option>Exhibition</option>
+            <option>Print Order Help</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea id="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message →</button>
+      </form>
+      <div class="contact-links">
+        <a href="#">Instagram</a>
+        <a href="#">500px</a>
+        <a href="#">Behance</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">LENS &amp; LIGHT</div>
+      <p>© 2025 [Your Name]. All rights reserved.<br>All images are protected by copyright.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>Made with intention &amp; obsession.</span>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Shipping</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <div class="lightbox-inner">
+      <div class="lightbox-image" id="lightboxImage"></div>
+      <div class="lightbox-info" id="lightboxInfo"></div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose">✕</button>
+      <h3>Your Cart</h3>
+      <div id="cartItems"></div>
+      <div class="cart-summary" id="cartSummary"></div>
+      <p class="modal-note">This is a demo store. Connect Stripe or your preferred payment provider to enable real checkout.</p>
+      <button class="btn btn-primary" style="width:100%;margin-top:1rem;">Proceed to Payment →</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
